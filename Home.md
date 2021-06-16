@@ -2,4 +2,4 @@ O sistema consiste em um jogo de Batalha naval onde dois jogadores jogam entre s
 	O sistema foi escolhido pela familiaridade dos participantes com jogos e o interesse de criação de um jogo gera um desafio, que ambos os integrantes gostam de encarar, contemplando conceitos utilizados em outras disciplinas tais como um sistema distribuído que faça uso de multicast onde dois jogadores conseguem interagir em uma sala privada.
 
 
-![](https://media.discordapp.net/attachments/701966367607357450/854364521300754452/BATTLESHIP.png)
+> ![](https://media.discordapp.net/attachments/701966367607357450/854364521300754452/BATTLESHIP.png)
