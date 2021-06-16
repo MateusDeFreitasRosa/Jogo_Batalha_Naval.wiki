@@ -17,3 +17,7 @@ Quantidade de Sprints: 4
 ![](https://lh4.googleusercontent.com/ACs4mo5fG_w4s8fPmzcmXJdwtRtj5T_MW3GU2_8pj_-J_u5XrqlI5Ex2tHDDryIalKMNmTjddB9iDfCDVxE5fKvGQXop4jTw95PKqOGhbgqFNm4g929WkyQwOQCIpmjuvVT_8Q9j)
 
 ![](https://lh4.googleusercontent.com/P-BX5I722voCyt-nKUVQfdaxdXOr-McZPi3XZdwxM_QH7jJV1N3gvL33PykdUHSw1JUG0dyQqwphvvZGaQ_IQCj3I9ivEfZQA2EUrV60n_DLQfg4xFevNZUI88woNTGBD8yZNyY0)
+
+Backlog:
+O backlog final foi o mesmo do backlog final pois seguimos o planejamento inicial até a finalização do projeto.
+Houve um transbordo de tarefas entre os sprints 1 e 2 enquanto os integrantes se adaptaram a plataforma, após essa etapa de adaptação não houveram mais transbordos.
