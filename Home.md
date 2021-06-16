@@ -1,0 +1,5 @@
+O sistema consiste em um jogo de Batalha naval onde dois jogadores jogam entre si, o jogador antes de iniciar o jogo pode posicionar as embarcações do modo que desejar, respeitando algumas regras básicas, as embarcações podem ser posicionadas verticalmente ou horizontalmente, o tabuleiro só pode conter uma embarcação de cada tipo, o sistema não permite a inserção de embarcações caso contenha partes que estejam fora do tabuleiro. Assim que o jogo é iniciado um jogador começa atirando em alguma posição no tabuleiro adversário, caso o jogador acerte alguma embarcação ele tem direito a mais um tiro consecutivo, caso erre passa a vez para o outro jogador.
+	O sistema foi escolhido pela familiaridade dos participantes com jogos e o interesse de criação de um jogo gera um desafio, que ambos os integrantes gostam de encarar, contemplando conceitos utilizados em outras disciplinas tais como um sistema distribuído que faça uso de multicast onde dois jogadores conseguem interagir em uma sala privada.
+
+
+![](https://media.discordapp.net/attachments/701966367607357450/854364521300754452/BATTLESHIP.png)
